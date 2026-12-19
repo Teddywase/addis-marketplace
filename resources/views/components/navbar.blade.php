@@ -52,7 +52,7 @@
                             <li class="panel-list-item"><a href="#">Tablet</a></li>
                             <li class="panel-list-item"><a href="#">Headphone</a></li>
                             <li class="panel-list-item">
-                                <a href="#"><img src="./assets/images/electronics-banner-1.jpg"
+                                <a href="#"><img src= {{ asset('images/electronics-banner-1.jpg') }}
                                         alt="headphone collection" width="250" height="119"></a>
                             </li>
                         </ul>
@@ -64,7 +64,7 @@
                             <li class="panel-list-item"><a href="#">Jacket</a></li>
                             <li class="panel-list-item"><a href="#">Sunglasses</a></li>
                             <li class="panel-list-item">
-                                <a href="#"><img src="./assets/images/mens-banner.jpg" alt="men's fashion" width="250"
+                                <a href="#"><img src={{ asset('images/mens-banner.jpg') }} alt="men's fashion" width="250"
                                         height="119"></a>
                             </li>
                         </ul>
@@ -76,7 +76,7 @@
                             <li class="panel-list-item"><a href="#">Cosmetics</a></li>
                             <li class="panel-list-item"><a href="#">Bags</a></li>
                             <li class="panel-list-item">
-                                <a href="#"><img src="./assets/images/womens-banner.jpg" alt="women's fashion"
+                                <a href="#"><img src={{ asset('images/womens-banner.jpg') }} alt="women's fashion"
                                         width="250" height="119"></a>
                             </li>
                         </ul>
@@ -88,7 +88,7 @@
                             <li class="panel-list-item"><a href="#">Mouse</a></li>
                             <li class="panel-list-item"><a href="#">Microphone</a></li>
                             <li class="panel-list-item">
-                                <a href="#"><img src="./assets/images/electronics-banner-2.jpg" alt="mouse collection"
+                                <a href="#"><img src= {{ asset('images/electronics-banner-2.jpg') }} alt="mouse collection"
                                         width="250" height="119"></a>
                             </li>
                         </ul>
